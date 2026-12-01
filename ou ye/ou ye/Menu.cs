@@ -28,5 +28,12 @@ namespace ou_ye
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			ProductosTabla a = new ProductosTabla();
+			a.Show();
+			this.Hide();
+		}
 	}
 }

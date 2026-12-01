@@ -9,6 +9,7 @@
 using System;
 using System.Drawing;
 using System.Windows.Forms;
+using System.Collections.Generic;
 
 namespace ou_ye
 {
@@ -17,6 +18,7 @@ namespace ou_ye
 	/// </summary>
 	public partial class Form2 : Form
 	{
+		public List<clista>lista = new List<clista>();
 		public Form2()
 		{
 			//
@@ -36,7 +38,7 @@ namespace ou_ye
 		
 		void Button1Click(object sender, EventArgs e)
 		{
-			int stock, clave; string nombre; double precio;
+			int stock, clave; double precio;
 			if (!int.TryParse(textBox1.Text, out clave))
 			    MessageBox.Show("clave no valida"+MessageBoxIcon.Error);
 			if (!int.TryParse(textBox2.Text, out stock))
@@ -45,6 +47,14 @@ namespace ou_ye
 			    MessageBox.Show("precio no valido"+MessageBoxIcon.Error);
 			if (string.IsNullOrWhiteSpace(textBox4.Text))
 				MessageBox.Show("nombre no valido"+MessageBoxIcon.Error);
+			clista producto=new clista(int.Parse(textBox1.Text), textBox4.Text, double.Parse(textBox3.Text), int.Parse(textBox2.Text));
+			lista.Add(producto);
+			this.Close();
+		}
+		
+		void Button2Click(object sender, EventArgs e)
+		{
+			this.Close();
 		}
 	}
 }

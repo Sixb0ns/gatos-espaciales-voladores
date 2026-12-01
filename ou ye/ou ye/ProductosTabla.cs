@@ -18,7 +18,7 @@ namespace ou_ye
 	/// </summary>
 	public partial class ProductosTabla : Form
 	{
-		List<clista> milista= new List<clista>();
+		List<clista> lista = new List<clista>();
 		public ProductosTabla()
 		{
 			//
@@ -38,7 +38,11 @@ namespace ou_ye
 		
 		void BtnAgregarClick(object sender, EventArgs e)
 		{
-			
+			Form2 b = new Form2();
+			b.lista = lista;
+            b.ShowDialog();
+            dgvDatos.DataSource = null;
+            dgvDatos.DataSource = lista;
 		}
 	}
 }
