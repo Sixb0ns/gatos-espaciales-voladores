@@ -38,7 +38,7 @@ namespace ou_ye
 				f.Show();
 				this.Hide();
 			}
-			else if((string.IsNullOrWhiteSpace(textBox1.Text) || string.IsNullOrWhiteSpace(textBox2.Text)) || (textBox1.Text !="Usuario" || textBox2.Text !="Contraseña"))
+			else
 			{
 				MessageBox.Show("El usuario o contraseña son incorrectos","Error",MessageBoxButtons.OK,MessageBoxIcon.Error);
 				return;

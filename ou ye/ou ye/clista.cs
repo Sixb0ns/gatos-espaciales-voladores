@@ -15,9 +15,16 @@ namespace ou_ye
 	/// </summary>
 	public class clista
 	{
-		public clista()
+		public int stock {get; set;}
+		public int codigo {get; set;}
+		public double precio {get; set;}
+		public string nombre {get; set;}
+		public clista(int Codigo, string Nombre, double Precio, int Stock)
 		{
-			
+			stock=Stock;
+			codigo=Codigo;
+			nombre=Nombre;
+			precio=Precio;
 		}
 	}
 }
