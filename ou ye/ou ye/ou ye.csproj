@@ -52,6 +52,10 @@
     <Compile Include="MainForm.Designer.cs">
       <DependentUpon>MainForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="Menu.cs" />
+    <Compile Include="Menu.Designer.cs">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </Compile>
     <Compile Include="ProductosTabla.cs" />
     <Compile Include="ProductosTabla.Designer.cs">
       <DependentUpon>ProductosTabla.cs</DependentUpon>
