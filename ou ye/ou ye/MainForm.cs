@@ -28,6 +28,21 @@ namespace ou_ye
 			//
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
+		
+		}
+		void Button1Click(object sender, EventArgs e)
+		{
+			if(textBox1.Text == "Usuario" && textBox2.Text == "Contraseña")
+			{
+				Menu f = new Menu();
+				f.Show();
+				this.Hide();
+			}
+			else if((string.IsNullOrWhiteSpace(textBox1.Text) || string.IsNullOrWhiteSpace(textBox2.Text)) || (textBox1.Text !="Usuario" || textBox2.Text !="Contraseña"))
+			{
+				MessageBox.Show("El usuario o contraseña son incorrectos","Error",MessageBoxButtons.OK,MessageBoxIcon.Error);
+				return;
+			}
 		}
 	}
 }
