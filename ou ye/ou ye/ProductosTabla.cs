@@ -9,6 +9,7 @@
 using System;
 using System.Drawing;
 using System.Windows.Forms;
+using System.Collections.Generic;
 
 namespace ou_ye
 {
@@ -17,6 +18,7 @@ namespace ou_ye
 	/// </summary>
 	public partial class ProductosTabla : Form
 	{
+		List<clista> milista= new List<clista>();
 		public ProductosTabla()
 		{
 			//
@@ -27,6 +29,16 @@ namespace ou_ye
 			//
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
+		}
+		
+		void DgvDatosCellContentClick(object sender, DataGridViewCellEventArgs e)
+		{
+			
+		}
+		
+		void BtnAgregarClick(object sender, EventArgs e)
+		{
+			
 		}
 	}
 }
