@@ -44,5 +44,10 @@ namespace ou_ye
 				return;
 			}
 		}
+		
+		void PictureBox1Click(object sender, EventArgs e)
+		{
+			MessageBox.Show("Usuario y Contraseña son el Usuario y Contraseña... y no rima con crug...");
+		}
 	}
 }
