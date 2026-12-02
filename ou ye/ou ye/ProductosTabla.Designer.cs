@@ -39,7 +39,7 @@ namespace ou_ye
 			this.dgvDatos = new System.Windows.Forms.DataGridView();
 			this.menuStrip1 = new System.Windows.Forms.MenuStrip();
 			this.tsbSalir = new System.Windows.Forms.ToolStripMenuItem();
-			this.btnBorrar = new System.Windows.Forms.Button();
+			this.btnEditar = new System.Windows.Forms.Button();
 			this.btnAgregar = new System.Windows.Forms.Button();
 			this.btnEditaer = new System.Windows.Forms.Button();
 			((System.ComponentModel.ISupportInitialize)(this.dgvDatos)).BeginInit();
@@ -49,9 +49,11 @@ namespace ou_ye
 			// dgvDatos
 			// 
 			this.dgvDatos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvDatos.Location = new System.Drawing.Point(12, 27);
+			this.dgvDatos.Location = new System.Drawing.Point(18, 42);
+			this.dgvDatos.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.dgvDatos.Name = "dgvDatos";
-			this.dgvDatos.Size = new System.Drawing.Size(414, 150);
+			this.dgvDatos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+			this.dgvDatos.Size = new System.Drawing.Size(621, 231);
 			this.dgvDatos.TabIndex = 0;
 			this.dgvDatos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvDatosCellContentClick);
 			// 
@@ -61,32 +63,36 @@ namespace ou_ye
 									this.tsbSalir});
 			this.menuStrip1.Location = new System.Drawing.Point(0, 0);
 			this.menuStrip1.Name = "menuStrip1";
-			this.menuStrip1.Size = new System.Drawing.Size(438, 24);
+			this.menuStrip1.Padding = new System.Windows.Forms.Padding(9, 3, 0, 3);
+			this.menuStrip1.Size = new System.Drawing.Size(657, 35);
 			this.menuStrip1.TabIndex = 1;
 			this.menuStrip1.Text = "menuStrip1";
 			// 
 			// tsbSalir
 			// 
 			this.tsbSalir.Name = "tsbSalir";
-			this.tsbSalir.Size = new System.Drawing.Size(41, 20);
+			this.tsbSalir.Size = new System.Drawing.Size(57, 29);
 			this.tsbSalir.Text = "&Salir";
 			// 
-			// btnBorrar
+			// btnEditar
 			// 
-			this.btnBorrar.Font = new System.Drawing.Font("Palatino Linotype", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnBorrar.Location = new System.Drawing.Point(13, 204);
-			this.btnBorrar.Name = "btnBorrar";
-			this.btnBorrar.Size = new System.Drawing.Size(86, 27);
-			this.btnBorrar.TabIndex = 2;
-			this.btnBorrar.Text = "Borrar";
-			this.btnBorrar.UseVisualStyleBackColor = true;
+			this.btnEditar.Font = new System.Drawing.Font("Palatino Linotype", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnEditar.Location = new System.Drawing.Point(20, 314);
+			this.btnEditar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+			this.btnEditar.Name = "btnEditar";
+			this.btnEditar.Size = new System.Drawing.Size(129, 42);
+			this.btnEditar.TabIndex = 2;
+			this.btnEditar.Text = "Editar";
+			this.btnEditar.UseVisualStyleBackColor = true;
+			this.btnEditar.Click += new System.EventHandler(this.BtnEditarClick);
 			// 
 			// btnAgregar
 			// 
 			this.btnAgregar.Font = new System.Drawing.Font("Palatino Linotype", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnAgregar.Location = new System.Drawing.Point(179, 204);
+			this.btnAgregar.Location = new System.Drawing.Point(268, 314);
+			this.btnAgregar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.btnAgregar.Name = "btnAgregar";
-			this.btnAgregar.Size = new System.Drawing.Size(86, 27);
+			this.btnAgregar.Size = new System.Drawing.Size(129, 42);
 			this.btnAgregar.TabIndex = 3;
 			this.btnAgregar.Text = "Agregar";
 			this.btnAgregar.UseVisualStyleBackColor = true;
@@ -95,26 +101,30 @@ namespace ou_ye
 			// btnEditaer
 			// 
 			this.btnEditaer.Font = new System.Drawing.Font("Palatino Linotype", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnEditaer.Location = new System.Drawing.Point(340, 204);
+			this.btnEditaer.Location = new System.Drawing.Point(510, 314);
+			this.btnEditaer.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.btnEditaer.Name = "btnEditaer";
-			this.btnEditaer.Size = new System.Drawing.Size(86, 27);
+			this.btnEditaer.Size = new System.Drawing.Size(129, 42);
 			this.btnEditaer.TabIndex = 4;
-			this.btnEditaer.Text = "Editar";
+			this.btnEditaer.Text = "Eliminar";
 			this.btnEditaer.UseVisualStyleBackColor = true;
+			this.btnEditaer.Click += new System.EventHandler(this.BtnEditaerClick);
 			// 
 			// ProductosTabla
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(438, 262);
+			this.ClientSize = new System.Drawing.Size(657, 403);
 			this.Controls.Add(this.btnEditaer);
 			this.Controls.Add(this.btnAgregar);
-			this.Controls.Add(this.btnBorrar);
+			this.Controls.Add(this.btnEditar);
 			this.Controls.Add(this.dgvDatos);
 			this.Controls.Add(this.menuStrip1);
 			this.MainMenuStrip = this.menuStrip1;
+			this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.Name = "ProductosTabla";
 			this.Text = "ProductosTabla";
+			this.Load += new System.EventHandler(this.ProductosTablaLoad);
 			((System.ComponentModel.ISupportInitialize)(this.dgvDatos)).EndInit();
 			this.menuStrip1.ResumeLayout(false);
 			this.menuStrip1.PerformLayout();
@@ -123,7 +133,7 @@ namespace ou_ye
 		}
 		private System.Windows.Forms.Button btnEditaer;
 		private System.Windows.Forms.Button btnAgregar;
-		private System.Windows.Forms.Button btnBorrar;
+		private System.Windows.Forms.Button btnEditar;
 		private System.Windows.Forms.ToolStripMenuItem tsbSalir;
 		private System.Windows.Forms.MenuStrip menuStrip1;
 		private System.Windows.Forms.DataGridView dgvDatos;

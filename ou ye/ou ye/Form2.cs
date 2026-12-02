@@ -19,6 +19,7 @@ namespace ou_ye
 	public partial class Form2 : Form
 	{
 		public List<clista>lista = new List<clista>();
+		public clista productoEditar = null;
 		public Form2()
 		{
 			//
@@ -39,22 +40,49 @@ namespace ou_ye
 		void Button1Click(object sender, EventArgs e)
 		{
 			int stock, clave; double precio;
-			if (!int.TryParse(textBox1.Text, out clave))
+			if (!int.TryParse(textBox1.Text, out clave)){
 			    MessageBox.Show("clave no valida"+MessageBoxIcon.Error);
-			if (!int.TryParse(textBox2.Text, out stock))
+				return;
+				}
+			if (!int.TryParse(textBox2.Text, out stock)){
 			    MessageBox.Show("stock no valido"+MessageBoxIcon.Error);
-			if (!double.TryParse(textBox3.Text, out precio))
+			    return;
+			}
+			if (!double.TryParse(textBox3.Text, out precio)){
 			    MessageBox.Show("precio no valido"+MessageBoxIcon.Error);
-			if (string.IsNullOrWhiteSpace(textBox4.Text))
+			    return;
+			}
+			if (string.IsNullOrWhiteSpace(textBox4.Text)){
 				MessageBox.Show("nombre no valido"+MessageBoxIcon.Error);
-			clista producto=new clista(int.Parse(textBox1.Text), textBox4.Text, double.Parse(textBox3.Text), int.Parse(textBox2.Text));
-			lista.Add(producto);
-			this.Close();
+				return;
+			}
+			if (productoEditar != null){
+				productoEditar.codigo = Convert.ToInt32(textBox1.Text);
+		        productoEditar.stock= Convert.ToInt32(textBox2.Text);
+		        productoEditar.precio= Convert.ToInt32(textBox3.Text);
+		        productoEditar.nombre = textBox4.Text;
+		    }
+		    else{
+		       clista producto=new clista(int.Parse(textBox1.Text), textBox4.Text, double.Parse(textBox3.Text), int.Parse(textBox2.Text));
+		       lista.Add(producto);
+		       this.Close();
+		    }
 		}
 		
 		void Button2Click(object sender, EventArgs e)
 		{
 			this.Close();
+		}
+		
+		void Form2Load(object sender, EventArgs e)
+		{
+			if (productoEditar != null)
+		    {
+		        textBox1.Text = productoEditar.codigo.ToString();
+		        textBox2.Text = productoEditar.stock.ToString();
+		        textBox3.Text = productoEditar.precio.ToString();
+		        textBox4.Text = productoEditar.nombre;
+		    }
 		}
 	}
 }

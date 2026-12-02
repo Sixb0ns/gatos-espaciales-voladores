@@ -44,5 +44,42 @@ namespace ou_ye
             dgvDatos.DataSource = null;
             dgvDatos.DataSource = lista;
 		}
+		
+		void ProductosTablaLoad(object sender, EventArgs e)
+		{
+		}
+		
+		void BtnEditaerClick(object sender, EventArgs e)
+		{
+			if(dgvDatos.CurrentCell!= null){
+				DialogResult r= MessageBox.Show("seguro que quieres eliminar el producto asignado?","Verificacion", MessageBoxButtons.YesNo,MessageBoxIcon.Exclamation);
+				
+				if(r== DialogResult.Yes){
+					int seleccion= dgvDatos.CurrentCell.RowIndex;
+					lista.RemoveAt(seleccion);
+					dgvDatos.DataSource = null;
+            		dgvDatos.DataSource = lista;
+				}
+			}
+			else{
+				MessageBox.Show("Seleccione la columna","Verificacion", MessageBoxButtons.OK,MessageBoxIcon.Exclamation);
+			}
+		}
+		
+		void BtnEditarClick(object sender, EventArgs e)
+		{
+			if(dgvDatos.CurrentCell!= null){
+				  int i = dgvDatos.CurrentCell.RowIndex;
+				  Form2 f= new Form2();
+				  f.lista= lista;
+				  f.productoEditar=lista[i];
+				  f.ShowDialog();
+				  dgvDatos.DataSource = null;
+    			  dgvDatos.DataSource = lista;
+			}
+			else{
+				MessageBox.Show("Seleccione la columna","Verificacion", MessageBoxButtons.OK,MessageBoxIcon.Exclamation);
+			}
+		}
 	}
 }
