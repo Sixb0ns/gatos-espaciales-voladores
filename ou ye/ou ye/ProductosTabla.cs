@@ -113,5 +113,10 @@ namespace ou_ye
 			}
 			
 		}
+		
+		void TsbSalirClick(object sender, EventArgs e)
+		{
+			Application.Exit();
+		}
 	}
 }

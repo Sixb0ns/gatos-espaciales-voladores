@@ -43,7 +43,7 @@ namespace ou_ye
 			// 
 			this.button1.BackColor = System.Drawing.Color.Transparent;
 			this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button1.Location = new System.Drawing.Point(73, 4);
+			this.button1.Location = new System.Drawing.Point(136, 119);
 			this.button1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.button1.Name = "button1";
 			this.button1.Size = new System.Drawing.Size(166, 41);
@@ -57,7 +57,7 @@ namespace ou_ye
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-			this.ClientSize = new System.Drawing.Size(337, 202);
+			this.ClientSize = new System.Drawing.Size(916, 529);
 			this.Controls.Add(this.button1);
 			this.DoubleBuffered = true;
 			this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
