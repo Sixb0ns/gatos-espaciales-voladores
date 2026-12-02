@@ -68,6 +68,20 @@ namespace ou_ye
 		
 		void BtnEditarClick(object sender, EventArgs e)
 		{
+			
+		}
+		
+		void AgregarToolStripMenuItemClick(object sender, EventArgs e)
+		{
+			Form2 b = new Form2();
+			b.lista = lista;
+            b.ShowDialog();
+            dgvDatos.DataSource = null;
+            dgvDatos.DataSource = lista;
+		}
+		
+		void EditarToolStripMenuItemClick(object sender, EventArgs e)
+		{
 			if(dgvDatos.CurrentCell!= null){
 				  int i = dgvDatos.CurrentCell.RowIndex;
 				  Form2 f= new Form2();
@@ -80,6 +94,24 @@ namespace ou_ye
 			else{
 				MessageBox.Show("Seleccione la columna","Verificacion", MessageBoxButtons.OK,MessageBoxIcon.Exclamation);
 			}
+		}
+		
+		void EliminarToolStripMenuItemClick(object sender, EventArgs e)
+		{
+			if(dgvDatos.CurrentCell!= null){
+				DialogResult r= MessageBox.Show("seguro que quieres eliminar el producto asignado?","Verificacion", MessageBoxButtons.YesNo,MessageBoxIcon.Exclamation);
+				
+				if(r== DialogResult.Yes){
+					int seleccion= dgvDatos.CurrentCell.RowIndex;
+					lista.RemoveAt(seleccion);
+					dgvDatos.DataSource = null;
+            		dgvDatos.DataSource = lista;
+				}
+			}
+			else{
+				MessageBox.Show("Seleccione la columna","Verificacion", MessageBoxButtons.OK,MessageBoxIcon.Exclamation);
+			}
+			
 		}
 	}
 }

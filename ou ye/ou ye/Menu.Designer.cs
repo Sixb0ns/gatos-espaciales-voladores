@@ -36,30 +36,17 @@ namespace ou_ye
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.label1 = new System.Windows.Forms.Label();
 			this.button1 = new System.Windows.Forms.Button();
 			this.SuspendLayout();
-			// 
-			// label1
-			// 
-			this.label1.BackColor = System.Drawing.Color.Transparent;
-			this.label1.Font = new System.Drawing.Font("Bradley Hand ITC", 21.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.ForeColor = System.Drawing.Color.Red;
-			this.label1.Location = new System.Drawing.Point(285, -2);
-			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(405, 94);
-			this.label1.TabIndex = 0;
-			this.label1.Text = "Bienvenidos al Menu Principal ";
 			// 
 			// button1
 			// 
 			this.button1.BackColor = System.Drawing.Color.Transparent;
-			this.button1.Font = new System.Drawing.Font("Tempus Sans ITC", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button1.Location = new System.Drawing.Point(60, 15);
-			this.button1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.button1.Location = new System.Drawing.Point(73, 4);
+			this.button1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(167, 69);
+			this.button1.Size = new System.Drawing.Size(166, 41);
 			this.button1.TabIndex = 1;
 			this.button1.Text = "Productos";
 			this.button1.UseVisualStyleBackColor = false;
@@ -67,18 +54,17 @@ namespace ou_ye
 			// 
 			// Menu
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-			this.ClientSize = new System.Drawing.Size(744, 450);
+			this.ClientSize = new System.Drawing.Size(337, 202);
 			this.Controls.Add(this.button1);
-			this.Controls.Add(this.label1);
-			this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.DoubleBuffered = true;
+			this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.Name = "Menu";
 			this.Text = "Menu";
 			this.ResumeLayout(false);
 		}
 		private System.Windows.Forms.Button button1;
-		private System.Windows.Forms.Label label1;
 	}
 }

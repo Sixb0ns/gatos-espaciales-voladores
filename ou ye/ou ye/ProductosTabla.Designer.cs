@@ -39,9 +39,9 @@ namespace ou_ye
 			this.dgvDatos = new System.Windows.Forms.DataGridView();
 			this.menuStrip1 = new System.Windows.Forms.MenuStrip();
 			this.tsbSalir = new System.Windows.Forms.ToolStripMenuItem();
-			this.btnEditar = new System.Windows.Forms.Button();
-			this.btnAgregar = new System.Windows.Forms.Button();
-			this.btnEditaer = new System.Windows.Forms.Button();
+			this.agregarToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.editarToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.eliminarToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			((System.ComponentModel.ISupportInitialize)(this.dgvDatos)).BeginInit();
 			this.menuStrip1.SuspendLayout();
 			this.SuspendLayout();
@@ -60,7 +60,10 @@ namespace ou_ye
 			// menuStrip1
 			// 
 			this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-									this.tsbSalir});
+									this.tsbSalir,
+									this.agregarToolStripMenuItem,
+									this.editarToolStripMenuItem,
+									this.eliminarToolStripMenuItem});
 			this.menuStrip1.Location = new System.Drawing.Point(0, 0);
 			this.menuStrip1.Name = "menuStrip1";
 			this.menuStrip1.Padding = new System.Windows.Forms.Padding(9, 3, 0, 3);
@@ -74,50 +77,32 @@ namespace ou_ye
 			this.tsbSalir.Size = new System.Drawing.Size(57, 29);
 			this.tsbSalir.Text = "&Salir";
 			// 
-			// btnEditar
+			// agregarToolStripMenuItem
 			// 
-			this.btnEditar.Font = new System.Drawing.Font("Palatino Linotype", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnEditar.Location = new System.Drawing.Point(20, 314);
-			this.btnEditar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-			this.btnEditar.Name = "btnEditar";
-			this.btnEditar.Size = new System.Drawing.Size(129, 42);
-			this.btnEditar.TabIndex = 2;
-			this.btnEditar.Text = "Editar";
-			this.btnEditar.UseVisualStyleBackColor = true;
-			this.btnEditar.Click += new System.EventHandler(this.BtnEditarClick);
+			this.agregarToolStripMenuItem.Name = "agregarToolStripMenuItem";
+			this.agregarToolStripMenuItem.Size = new System.Drawing.Size(88, 29);
+			this.agregarToolStripMenuItem.Text = "Agregar";
+			this.agregarToolStripMenuItem.Click += new System.EventHandler(this.AgregarToolStripMenuItemClick);
 			// 
-			// btnAgregar
+			// editarToolStripMenuItem
 			// 
-			this.btnAgregar.Font = new System.Drawing.Font("Palatino Linotype", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnAgregar.Location = new System.Drawing.Point(268, 314);
-			this.btnAgregar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-			this.btnAgregar.Name = "btnAgregar";
-			this.btnAgregar.Size = new System.Drawing.Size(129, 42);
-			this.btnAgregar.TabIndex = 3;
-			this.btnAgregar.Text = "Agregar";
-			this.btnAgregar.UseVisualStyleBackColor = true;
-			this.btnAgregar.Click += new System.EventHandler(this.BtnAgregarClick);
+			this.editarToolStripMenuItem.Name = "editarToolStripMenuItem";
+			this.editarToolStripMenuItem.Size = new System.Drawing.Size(69, 29);
+			this.editarToolStripMenuItem.Text = "Editar";
+			this.editarToolStripMenuItem.Click += new System.EventHandler(this.EditarToolStripMenuItemClick);
 			// 
-			// btnEditaer
+			// eliminarToolStripMenuItem
 			// 
-			this.btnEditaer.Font = new System.Drawing.Font("Palatino Linotype", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnEditaer.Location = new System.Drawing.Point(510, 314);
-			this.btnEditaer.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-			this.btnEditaer.Name = "btnEditaer";
-			this.btnEditaer.Size = new System.Drawing.Size(129, 42);
-			this.btnEditaer.TabIndex = 4;
-			this.btnEditaer.Text = "Eliminar";
-			this.btnEditaer.UseVisualStyleBackColor = true;
-			this.btnEditaer.Click += new System.EventHandler(this.BtnEditaerClick);
+			this.eliminarToolStripMenuItem.Name = "eliminarToolStripMenuItem";
+			this.eliminarToolStripMenuItem.Size = new System.Drawing.Size(86, 29);
+			this.eliminarToolStripMenuItem.Text = "Eliminar";
+			this.eliminarToolStripMenuItem.Click += new System.EventHandler(this.EliminarToolStripMenuItemClick);
 			// 
 			// ProductosTabla
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(657, 403);
-			this.Controls.Add(this.btnEditaer);
-			this.Controls.Add(this.btnAgregar);
-			this.Controls.Add(this.btnEditar);
+			this.ClientSize = new System.Drawing.Size(657, 292);
 			this.Controls.Add(this.dgvDatos);
 			this.Controls.Add(this.menuStrip1);
 			this.MainMenuStrip = this.menuStrip1;
@@ -131,9 +116,9 @@ namespace ou_ye
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
-		private System.Windows.Forms.Button btnEditaer;
-		private System.Windows.Forms.Button btnAgregar;
-		private System.Windows.Forms.Button btnEditar;
+		private System.Windows.Forms.ToolStripMenuItem eliminarToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem editarToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem agregarToolStripMenuItem;
 		private System.Windows.Forms.ToolStripMenuItem tsbSalir;
 		private System.Windows.Forms.MenuStrip menuStrip1;
 		private System.Windows.Forms.DataGridView dgvDatos;
