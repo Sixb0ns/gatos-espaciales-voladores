@@ -76,6 +76,7 @@ namespace ou_ye
 			this.tsbSalir.Name = "tsbSalir";
 			this.tsbSalir.Size = new System.Drawing.Size(57, 29);
 			this.tsbSalir.Text = "&Salir";
+			this.tsbSalir.Click += new System.EventHandler(this.TsbSalirClick);
 			// 
 			// agregarToolStripMenuItem
 			// 
@@ -102,6 +103,7 @@ namespace ou_ye
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
 			this.ClientSize = new System.Drawing.Size(657, 292);
 			this.Controls.Add(this.dgvDatos);
 			this.Controls.Add(this.menuStrip1);

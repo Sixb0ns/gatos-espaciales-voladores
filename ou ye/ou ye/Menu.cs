@@ -23,7 +23,8 @@ namespace ou_ye
 			// The InitializeComponent() call is required for Windows Forms designer support.
 			//
 			InitializeComponent();
-			
+			this.BackgroundImage = Image.FromFile("fondo.png");
+    		this.BackgroundImageLayout = ImageLayout.Stretch;
 			//
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
